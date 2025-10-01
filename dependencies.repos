@@ -1,8 +1,8 @@
 repositories:
   br2_gazebo_worlds:
     type: git
-    url: https://github.com/Tiago-Harmonic/br2_gazebo_worlds.git
-    version: main
+    url: https://github.com/EGAlberts/br2_gazebo_worlds.git
+    version: humble-fortress
   launch_pal:
     type: git
     url: https://github.com/Tiago-Harmonic/launch_pal.git
@@ -29,8 +29,8 @@ repositories:
     version: jazzy
   play_motion2:
     type: git
-    url: https://github.com/Tiago-Harmonic/play_motion2.git
-    version: jazzy
+    url: https://github.com/pal-robotics/play_motion2.git
+    version: fb757df
   pmb2_navigation:
     type: git
     url: https://github.com/Tiago-Harmonic/pmb2_navigation.git
@@ -41,8 +41,8 @@ repositories:
     version: jazzy
   tiago_moveit_config:
     type: git
-    url: https://github.com/Tiago-Harmonic/tiago_moveit_config.git
-    version: jazzy
+    url: https://github.com/pal-robotics/tiago_moveit_config.git
+    version: humble-devel
   tiago_navigation:
     type: git
     url: https://github.com/Tiago-Harmonic/tiago_navigation
